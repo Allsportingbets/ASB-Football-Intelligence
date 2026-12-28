@@ -59,3 +59,7 @@ An independent sports analytics and editorial project based in Italy.
 Copyright © Allsportingbets. All rights reserved.
 
 This repository contains public project documentation. The proprietary software source code is not publicly distributed.
+
+## Technical Documentation
+
+[Read the ASB Football Intelligence Technical Methodology](./METHODOLOGY.md)
